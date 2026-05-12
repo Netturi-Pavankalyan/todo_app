@@ -1,16 +1,82 @@
-# todo_app
+# 📝 Todo App – Flutter
 
-A new Flutter project.
+A simple and clean Todo App built using Flutter.  
+This application helps users manage daily tasks with features like adding tasks, marking tasks as completed, and deleting tasks.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+- ✅ Add new tasks
+- ✅ Mark tasks as completed
+- ✅ Delete tasks
+- ✅ Duplicate task validation
+- ✅ Empty task validation
+- ✅ Custom reusable widgets
+- ✅ Clean and simple UI
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
+## 📸 Screens
+
+### Home Screen
+- Displays all todo tasks
+- Checkbox for task completion
+- Delete button for removing tasks
+
+### Dialog Box
+- Used to add new tasks
+- Includes Save and Cancel buttons
+
+---
+
+## 🛠️ Technologies Used
+
+- Flutter
+- Dart
+- Material Design Widgets
+
+## ⚙️ Functionality
+
+### Add Task
+Users can add a new task using the floating action button.
+
+### Validation
+- Prevents empty tasks
+- Prevents duplicate tasks
+
+### Complete Task
+Checkbox allows users to mark tasks as completed.
+
+### Delete Task
+Users can remove tasks using the delete icon.
+
+---
+
+## ▶️ Getting Started
+
+### Prerequisites
+
+- Flutter SDK installed
+- Android Studio / VS Code
+
+
+## 📌 Future Improvements
+
+- Local database storage
+- Dark mode
+- Task categories
+- Edit task feature
+- Due dates & reminders
+
+---
+
+## 👨‍💻 Author
+
+Developed by **Pavankalyan**
+
+---
+
+## ⭐ GitHub
+
+If you like this project, give it a ⭐ on GitHub.
